@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import Login from './Login';
 import { Link, useNavigate } from 'react-router-dom';
+import axios from 'axios';
 
 export default function R() {
     
@@ -74,23 +75,39 @@ export default function R() {
             console.log({[e.target.name]:e.target.value})
 
   }
+  
 
-  const handleRegister =()=>{
-         const {name,email,password,confirmpassword} = enter;
-         if(!name || !email || !password || !confirmpassword){
-          alert("please fill in all the fields before submitting");
-          return;
-         }
-        
-         const existinguser = JSON.parse(localStorage.getItem('users')) || [];
-         const newuswer = [...existinguser,enter];
-         localStorage.setItem('users',JSON.stringify(newuswer));
-         alert("Registration succesfull")
-         navigate ('/')
+ const handleRegister = async () => {
+    const { name, email, password, confirmpassword } = enter;
 
+    if (!name || !email || !password || !confirmpassword) {
+        alert("Please fill in all the fields before submitting");
+        return;
+    }
 
+    if (password !== confirmpassword) {
+        alert("Passwords do not match");
+        return;
+    }
 
-  }
+    try {
+        const res = await axios.post('http://localhost:5000/api/auth/register', {
+            name,
+            email,
+            password
+        });
+
+        alert(res.data.msg);  // success message from backend
+        navigate('/');        // redirect to login page
+    } catch (err) {
+        console.error(err);
+        if (err.response && err.response.data && err.response.data.msg) {
+            alert(err.response.data.msg);
+        } else {
+            alert('Registration failed. Please try again.');
+        }
+    }
+}
 
 
   return (

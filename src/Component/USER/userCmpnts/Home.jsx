@@ -128,9 +128,25 @@ const AmazonClone = () => {
         <div className="box-img" style={{ backgroundImage: `url(${img})` }}></div>
         <p>See more</p>
       </div>
+      
     </div>
         ))}
+        
       </div>
+           <div className="shopsection">
+  {[box1Image, box2Image, box3Image, box4Image, box5Image].map((img, idx) => (
+    <div key={idx} className="box">
+      <div className="box-cont">
+        <h3>{['Curtains and Bedsheets', 'Facial Products', 'Furniture & Chairs', 'Smartphones for you', 'Makeup Kits'][idx]}</h3>
+        <div className="box-img" style={{ backgroundImage: `url(${img})` }}></div>
+        <p>See more</p>
+      </div>
+      
+    </div>
+        ))}
+        
+      </div>
+      
     </>
   );
 };
