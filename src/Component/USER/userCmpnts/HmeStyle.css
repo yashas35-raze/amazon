@@ -1,0 +1,291 @@
+
+
+
+* {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* NAVBAR */
+.navbar {
+  height: 60px;
+  background-color: hsl(205, 80%, 55%);
+  color: rgb(255, 255, 255);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.nav-logo {
+  height: 60px;
+  width: 100px;
+  display: flex;
+  margin-left: -100px;
+}
+
+.logo {
+  background-image: url('images/shopfy.png');
+  background-size: 100px 75px;
+  height: 60px;
+  width: 100px;
+  margin-left: auto;
+}
+
+.border {
+  border: 2px transparent;
+  transition: border 0.3s;
+}
+
+.border:hover {
+  border: 1.5px solid white;
+}
+
+/* ADDRESS */
+.address {
+  margin-left: 5px;
+}
+
+.one {
+  color: rgb(173, 167, 167);
+  font-size: 0.65rem;
+  margin-left: 30px;
+  margin-top: 2px;
+}
+
+.two {
+  color: aliceblue;
+  font-size: 0.80rem;
+  margin-left: 5px;
+  margin-top: 2px;
+}
+
+.address-icon {
+  display: flex;
+  align-items: center;
+  margin-top: 2px;
+  margin-left: 15px;
+}
+
+/* SEARCH BAR */
+.nav-search {
+  display: flex;
+  height: 40px;
+  width: 700px;
+  border-radius: 4px;
+  margin-left: 25px;
+}
+
+.nav-search:hover {
+  border: 1.5px solid rgb(245, 181, 7);
+}
+
+.search-one {
+  background-color: #f3f3f3;
+  font-size: 11px;
+  height: 40px;
+  width: 45px;
+  text-align: center;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.search-two {
+  width: 650px;
+  font-size: 15px;
+  padding-left: 8px;
+  border: none;
+}
+
+.search-icon {
+  height: 40px;
+  background-color: rgb(243, 228, 19);
+  color: #0f1111;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+/* LANGUAGE AND COUNTRY */
+.country {
+  display: flex;
+  height: 25px;
+  margin-left: 15px;
+}
+
+.lang {
+  font-size: 14px;
+  font-weight: 700;
+  margin-left: 5px;
+  margin-top: 5px;
+}
+
+.cl {
+  background-color: #eaf7f7;
+  color: #040000;
+  border-color: #090c0c;
+}
+
+/* MESSAGES */
+.message {
+  margin-left: 10px;
+  text-align: center;
+  height: 35px;
+}
+
+.greet {
+  font-size: 12px;
+}
+
+.acc {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.message2 .feed {
+  margin-left: 20px;
+  font-size: 12px;
+}
+
+.message2 .back {
+  margin-left: 20px;
+  font-weight: 700;
+}
+
+/* CART */
+.navcart {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.cart {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* PANEL */
+.panel {
+  height: 40px;
+  background-color: #222f3d;
+  display: flex;
+  color: #f3f3f3;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.panel-all {
+  margin-left: 2px;
+  font-weight: bold;
+}
+
+.panel-ops p {
+  display: inline;
+  margin-left: 50px;
+}
+
+.hidden-list {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  width: 100px;
+  z-index: 1000;
+}
+
+.hidden-list li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.hidden-list li:hover {
+  background-color: #ddd;
+}
+
+.shop {
+  margin-left: 550px;
+}
+
+/* HERO */
+.hero {
+  background-image: url('images/hero_image.jpg');
+  background-size: cover;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero-mes {
+  background-color: #f3f3f3;
+  color: #0f1111;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  width: 90%;
+  margin-bottom: 25px;
+}
+
+.hero-mes a {
+  color: #007185;
+}
+
+/* SHOP SECTION */
+.shopsection {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #e2e7e6;
+  flex-wrap: wrap;
+  padding: 20px 0;
+}
+
+/* BOX */
+.box {
+  border: 2px solid white;
+  height: 400px;
+  width: 18%;
+  background-color: white;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.box h3 {
+  margin-top: 10px;
+}
+
+.box p {
+  font-size: 13px;
+  color: #007185;
+}
+
+.box p:hover {
+  color: orangered;
+}
+
+.box-img {
+  height: 320px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  background-size: cover;
+  background-position: center;
+}
+
+.box-cont {
+  margin-left: 20px;
+  margin-right: 20px;
+}
